@@ -1,0 +1,10 @@
+version: "3.9"
+services:
+  db:
+    image: postgres:13.3
+    environment:
+      POSTGRES_DB: "blog-apidb"
+      POSTGRES_USER: "daniiluser"
+      POSTGRES_PASSWORD: "dan11lgricaev"
+    ports:
+      - "5432:5432"
